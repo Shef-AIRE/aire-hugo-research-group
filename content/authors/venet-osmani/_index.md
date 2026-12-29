@@ -10,11 +10,11 @@ authors:
 superuser: false
 
 # Role/position
-role: Senior Lecturer in Data Science
+role: Professor of Clinical AI and Machine Learning
 
 # Organizations/Affiliations
 organizations:
-- name: The University of Sheffield
+- name: Queen Mary University of London
   url: ""
 
 # Short bio (displayed in user profile at end of posts)

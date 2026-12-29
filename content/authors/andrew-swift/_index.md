@@ -9,7 +9,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Senior Clinical Research Fellow
+role: Professor of Cardiothoracic Radiology
 
 # Organizations/Affiliations
 organizations:

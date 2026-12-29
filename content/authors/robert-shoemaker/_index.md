@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor of Eighteenth-Century British History
+role: Emeritus Professor of Eighteenth-Century British History
 
 # Organizations/Affiliations
 organizations:

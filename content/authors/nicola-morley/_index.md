@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor in Material Physics, and Head of Department of Materials Science and Engineering
+role: Professor in Material Physics and Deputy Head of School
 
 # Organizations/Affiliations
 organizations:
@@ -30,6 +30,7 @@ bio:
 user_groups:
 - Collaborators
 ---
-Nicola Morley is the Head of Department of Materials Science and Engineering. She was appointed as Lecturer to the department in May 2005 and promoted to Senior Lecturer in January 2014 and Professor in January 2019.
 
-Her research centres on functional magnetic materials, including the understanding and development of magnetic films to be used in magnetic devices and sensors.
+Nicola is Professor in Material Physics and Deputy Head of the School of Chemical, Materials and Biological Engineering at Sheffield.
+
+She studies functional magnetic materials, including thin films for magnetic devices and sensors. See her [Sheffield profile](https://sheffield.ac.uk/cmbe/people/cbe-academic-staff/nicola-morley) for more information.

@@ -1,0 +1,75 @@
+{{ define "main" }}
+{{ $copy := site.Data.aire }}
+<section class="hero" id="about">
+  <div class="wrap hero-inner">
+    <div class="lead">
+      <div class="affiliation"><a href="https://sheffield.ac.uk/">University of Sheffield</a><b> / </b><a href="https://sheffield.ac.uk/machine-intelligence">Centre for Machine Intelligence</a></div>
+      <h1>Sheffield AI <br>Research Engineering</h1>
+      <p class="statement">{{ $copy.statement }}</p>
+      <p>{{ $copy.intro | markdownify }}</p>
+      <div class="actions"><a class="button primary" href="/#research">Explore our research {{ partial "icon" "down" }}</a><a class="button secondary" href="/#contact">Work with us {{ partial "icon" "arrow" }}</a></div>
+    </div>
+    <img class="art" src="/aire/discovery.webp" alt="" width="1536" height="1024" fetchpriority="high">
+  </div>
+</section>
+<section class="band tint" id="research"><div class="wrap">
+  <div class="heading"><h2>Research highlights</h2><a class="link" href="/project/">All projects {{ partial "icon" "arrow" }}</a></div>
+  <div class="features">
+    {{ range $copy.highlights }}
+    <a class="story" href="/project/{{ .project }}/">
+      <img src="/aire/{{ .image }}" class="image-{{ .project }}" alt="" width="1024" height="512">
+      <div><span class="eyebrow">{{ .category }}</span>
+        <h3>{{ .headline }}</h3><p>{{ .result }}</p>
+        <span class="link">Explore project {{ partial "icon" "arrow" }}</span></div>
+    </a>
+    {{ end }}
+  </div>
+  <p class="caption">Images are illustrative. <a href="https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Sag_(10).jpg">Brain MRI by 511KeV</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), cropped for display. See the papers for the original study figures.</p>
+</div></section>
+<section class="band" id="projects"><div class="wrap split">
+  <div><h2>Current projects</h2>
+    <p class="deck">When is an extra measurement worth taking?</p>
+    <p>A scan can add information to a patient’s medical history. But does it improve a prediction enough to justify the time and cost? How well can a model work without it?</p>
+    <p>Our research in multimodal AI explores how to combine different sources of evidence and how to test whether a prediction holds up when conditions change.</p>
+    <div class="links"><a class="link" href="/project/#earlier">Earlier work {{ partial "icon" "arrow" }}</a></div>
+  </div>
+  <div class="rows">{{ range (where (where site.RegularPages "Section" "project") "Params.aire_status" "Current").ByWeight }}{{ partial "project-row" . }}{{ end }}</div>
+</div></section>
+<section class="band tint" id="software"><div class="wrap">
+  <div class="heading"><h2>Open research software</h2><a class="link" href="https://github.com/Shef-AIRE">AIRE on GitHub {{ partial "icon" "external" }}</a></div>
+  <div class="software">{{ range $copy.software }}
+    <article id="{{ .name | urlize }}">
+      {{ with .logo }}<img class="software-logo" src="/aire/{{ . }}" alt="" width="52" height="52" loading="lazy">{{ else }}{{ partial "icon" .icon }}{{ end }}
+      <div><h3>{{ .name }}</h3><p>{{ .text }}</p>
+    <div class="links">{{ range .links }}<a class="link" href="{{ index . 1 }}">{{ index . 0 }} {{ partial "icon" "external" }}</a>{{ end }}</div></div></article>
+  {{ end }}</div>
+</div></section>
+<section class="band" id="team"><div class="wrap">
+  <div class="heading"><h2>Meet the team</h2><a class="link" href="/team/#former">Former members {{ partial "icon" "arrow" }}</a></div>
+  {{ partial "people.html" . }}
+</div></section>
+<section class="band tint" id="support"><div class="wrap">
+  <span id="acknowledgement"></span>
+  <div class="split">
+    <div><h2>Funding and support</h2>
+      <p class="deck">The University of Sheffield’s <a href="https://sheffield.ac.uk/machine-intelligence">Centre for Machine Intelligence</a> (CMI) funded five AI Research Engineers for three years to establish AIRE.</p>
+      <p>CMI’s investment gave us time to develop open software with researchers across the University of Sheffield. Today, external grants also support our work on open benchmarks and cancer detection.</p>
+      <p>CMI through AIRE, EPSRC through UKOMAIN, and Wellcome have all supported <a href="/#pykale">PyKale</a>.</p>
+      <p class="scope">These figures cover all partners over the life of each award. Only part of each award supports AIRE’s work.</p>
+    </div>
+    <div class="grants">{{ range $copy.support }}<article><span class="eyebrow">{{ .scope }}</span><h3><a href="/project/{{ .project }}/">{{ .name }}</a></h3><p>{{ .copy }}</p><a class="link" href="{{ .link }}">{{ if hasPrefix .link "https://gtr.ukri.org/" }}UKRI award record{{ else }}Funding details{{ end }} {{ partial "icon" "external" }}</a></article>{{ end }}</div>
+  </div>
+  <div class="giving" id="giving">
+    <div><h3>Supporting AIRE</h3><p>Even a small gift can help an engineer continue a project or access a research tool.</p></div>
+    <div><p>We thank Sheffield alumni Dr Dinesh Naik and Dr Sandra Naik for their gifts to AIRE. For example, they helped fund <a href="/author/jiayang-zhang/">Jiayang Zhang’s</a> work on our <a href="https://eprints.whiterose.ac.uk/id/eprint/233872/"><i>Nature Machine Intelligence</i> Perspective on multimodal AI</a>.</p>
+    <div class="links"><a class="link" href="mailto:h.lu@sheffield.ac.uk?subject=Supporting%20Sheffield%20AIRE">Discuss a gift with Haiping {{ partial "icon" "arrow" }}</a><a class="link" href="https://sheffield.ac.uk/giving/contact">University Giving team {{ partial "icon" "external" }}</a></div></div>
+  </div>
+</div></section>
+<section class="band partner" id="contact"><div class="wrap split">
+  <div><h2>Work with us</h2><p>We welcome funded collaborations with researchers, industry and public sector partners.</p><p><a href="/#giving">Interested in making a gift?</a></p></div>
+  <div><p><strong>Our engineers’ time must be funded.</strong> We can discuss projects with an existing budget or a joint grant proposal that includes AIRE staff costs. We cannot offer unpaid project work.</p>
+    <p>Please include your research question, the data available, the engineering contribution you need, your timeline and the budget or funding call.</p>
+    <a class="button" href="mailto:aire-head-group@sheffield.ac.uk?subject=Funded%20collaboration%20with%20AIRE">aire-head-group@sheffield.ac.uk {{ partial "icon" "arrow" }}</a>
+  </div>
+</div></section>
+{{ end }}

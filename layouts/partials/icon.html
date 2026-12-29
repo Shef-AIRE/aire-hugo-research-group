@@ -1,0 +1,12 @@
+<svg class="icon ico-{{ . }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{{- if eq . "arrow" -}}<path d="M3 12h17m-6.5-6.5L20 12l-6.5 6.5"/>
+{{- else if eq . "down" -}}<path d="M12 3v17m-6.5-6.5L12 20l6.5-6.5"/>
+{{- else if eq . "external" -}}<path d="M5 19 19 5M6 5h13v13"/>
+{{- else if eq . "search" -}}<circle cx="10" cy="10" r="7.4"/><path d="m16 16 5 5"/>
+{{- else if eq . "moon" -}}<path d="M20.7 14.2A9.3 9.3 0 0 1 9.8 3.3a9.2 9.2 0 1 0 10.9 10.9Z"/>
+{{- else if eq . "sun" -}}<circle cx="12" cy="12" r="4.7"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4"/>
+{{- else if eq . "menu" -}}<path d="M2 5h20M2 12h20M2 19h20"/>
+{{- else if eq . "close" -}}<path d="M5 5l14 14M19 5 5 19"/>
+{{- else if eq . "file" -}}<path d="M4 2h12l4 4v16H4ZM8 8h4m-4 5h8m-8 4h6"/>
+{{- else if eq . "crystal" -}}<path d="m12 1 10 6v10l-10 6-10-6V7Zm10 6-10 6L2 7m10 6v10M7 4l10 6v10"/>
+{{- end -}}</svg>

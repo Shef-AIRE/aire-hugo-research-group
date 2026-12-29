@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="reading">
+  <a href="/team/" class="link back">← AIRE team</a>
+  <div class="bio">{{ partial "portrait" . }}<div><span class="eyebrow">{{ with .Params.user_groups }}{{ if eq (index . 0) "Research engineers" }}AI Research Engineer{{ else }}{{ index . 0 }}{{ end }}{{ else }}Project collaborator{{ end }}</span>
+    <h1>{{ .Title }}</h1><p>{{ .Params.role }}</p>
+    {{ with .Params.organizations }}{{ range . }}<p>{{ .name }}</p>{{ end }}{{ end }}
+  </div></div>
+  <div class="prose">{{ .Content }}</div>
+  {{ $work := where (where .Pages "Section" "project") "Params.private" "ne" true }}
+  {{ with $work }}<h2 class="more">Research with AIRE</h2><div class="rows">{{ range .ByWeight }}{{ partial "project-row" . }}{{ end }}</div>{{ end }}
+</article>{{ end }}

@@ -9,7 +9,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Clinical Lecturer
+role: Senior Clinical Research Fellow
 
 # Organizations/Affiliations
 organizations:

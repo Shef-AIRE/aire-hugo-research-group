@@ -17,9 +17,9 @@ marketing:
   seo:
     site_type: Organization
     local_business_type: ''
-    org_name: ''
-    description: 'A highly-customizable Hugo research group theme powered by Wowchemy website builder.'
-    twitter: 'wowchemy'
+    org_name: 'Sheffield AI Research Engineering'
+    description: 'The AI Research Engineering (AIRE) team at the University of Sheffield conducts original AI research and builds open-source software libraries and benchmarks.'
+    twitter: ''
   analytics:
     google_analytics: 'G-3JPNFMGNCV'
     baidu_tongji: ''
@@ -70,7 +70,7 @@ features:
   privacy_pack:
     enable: false
   repository:
-    url: 'https://github.com/<username>/<repository>'
+    url: 'https://github.com/Shef-AIRE/aire-hugo-research-group'
     content_dir: content
     branch: main
   avatar:

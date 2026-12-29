@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Lecturer at School of Mathematics and Statistics
+role: Lecturer in the School of Mathematical and Physical Sciences
 
 # Organizations/Affiliations
 organizations:

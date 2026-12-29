@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Lecturer in Testing
+role: Senior Lecturer in Testing
 
 # Organizations/Affiliations
 organizations:

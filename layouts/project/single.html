@@ -1,0 +1,17 @@
+{{ define "main" }}
+<article class="reading">
+  <a class="link back" href="/project/">← Research projects</a>
+  <p class="eyebrow">{{ if eq .Params.aire_status "Current" }}Current research{{ else if eq .Params.aire_status "Earlier" }}Earlier research{{ else }}Project archive{{ end }}</p>
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.aire_links }}<div class="links resources">{{ range . }}<a href="{{ .url }}" class="link">{{ .name }} {{ partial "icon" "external" }}</a>{{ end }}</div>{{ end }}
+  <div class="prose">{{ .Content }}</div>
+  {{/* Keep all author relationships for collaborator profiles. Only display AIRE members here. */}}
+  {{ $aireGroups := slice "Leadership" "Research engineers" "Former members" }}
+  {{ with where (.GetTerms "authors") "Params.user_groups" "intersect" $aireGroups }}
+  <div class="contributors"><h2>AIRE contributors</h2>
+    <div class="names">{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</div>
+  </div>
+  {{ end }}
+  {{ if eq .Params.aire_status "Current" }}<a class="button primary" href="/#contact">Discuss a funded collaboration {{ partial "icon" "arrow" }}</a>{{ end }}
+</article>
+{{ end }}

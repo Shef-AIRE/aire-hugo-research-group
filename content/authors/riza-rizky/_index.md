@@ -1,41 +1,19 @@
 ---
-# Display name
 title: Lalu Muhammad Riza Rizky
-
-# Username (this should match the folder name)
 authors:
 - riza-rizky
-
-# Is this the primary user of the site?
 superuser: false
-
-# Role/position
-role: AI Research Engineer
-
-# Organizations/Affiliations
+role: Former AI Research Engineer
 organizations:
-- name: The University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
-interests:
-- Probabilistic Machine Learning
-- Neuroimaging
-- Representation Learning
-
-# Social/Academic Networking
-# For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
+- name: University of Sheffield
+  url: https://sheffield.ac.uk/
+bio: Riza worked on neuroimaging in the AIRE team from April 2024 to November 2025.
 user_groups:
-- Researchers
+- Former members
+aire_order: 1
+aire_role: Former AI Research Engineer
 ---
 
-Riza is an AI Research Engineer (AIRE) at the University of Sheffield, under the lead of [Prof. Haiping Lu](https://haipinglu.github.io).
+Riza was an AI Research Engineer at Sheffield from April 2024 to November 2025. He contributed to the team’s [brain imaging research on neuropathic pain](/project/nerve-pain-detection/).
 
-Riza recieved his Master's degree in Artificial Intelligence from The University of Edinburgh. See his [LinkedIn](https://www.linkedin.com/in/zarizky/) for more information. 
+He holds a master’s degree in Artificial Intelligence from the University of Edinburgh. See his [LinkedIn page](https://www.linkedin.com/in/zarizky/) for more information.

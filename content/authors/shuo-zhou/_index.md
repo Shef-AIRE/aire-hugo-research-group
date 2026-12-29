@@ -1,40 +1,28 @@
 ---
-# Display name
 title: Shuo Zhou
-
-# Username (this should match the folder name)
 authors:
 - shuo-zhou
-
-# Is this the primary user of the site?
 superuser: false
-
-# Role/position
-role: Deputy Head of AI Research Engineering, and Academic Fellow in Machine Learning
-
-# Organizations/Affiliations
+role: Founding Deputy Head of AI Research Engineering and Lecturer in Machine Learning
 organizations:
-- name: The University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
+- name: University of Sheffield
+  url: https://sheffield.ac.uk/
+bio: Shuo helped establish AIRE and continues to work with the team on brain imaging and protein modelling.
 interests:
-- Machine Learning for Healthcare
-- AI Engineering
-
-# Social/Academic Networking
-# For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
+- Neuroimaging
+- Protein modelling
+- Interpretable machine learning
 user_groups:
-- Researchers
+- Leadership
+aire_order: 3
+aire_role: Founding Deputy Head of AIRE
+aire_focus: Brain imaging and protein modelling
 ---
 
-Shuo is an Academic Fellow in Machine Learning at the Machine Learning Research Group, Department of Computer Science, and Deputy Head of AI Research Engineering at the Centre for Machine Intelligence, University of Sheffield. 
+Shuo helped establish AIRE as its founding Deputy Head and remains a member of the leadership team. He is a Lecturer in Machine Learning in Sheffield’s School of Computer Science.
 
-He received his Ph.D. degree in Computer Science and his Master's degree in Advanced Computer Science from the University of Sheffield, in 2022 and 2017, respectively. See his [homepage](https://shuo-zhou.github.io/) for more information.
+He studies how to make machine learning models more robust and interpretable. His work with AIRE includes [predicting treatment response from brain scans](/project/nerve-pain-detection/) and investigating [how proteins assemble into virus-like particles](/project/virus-like-particles/).
+
+He also contributes to [PyKale](https://pykale.github.io/), an open-source library for multimodal machine learning.
+
+See his [homepage](https://shuo-zhou.github.io/) for more information.

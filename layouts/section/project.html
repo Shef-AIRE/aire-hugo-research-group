@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="wrap archive band">
+  <a class="link back" href="/#research">← Research highlights</a><h1>Research projects</h1>
+  <div class="filters" role="group" aria-label="Filter research projects">
+    {{ range slice "All" "Healthcare and medicine" "Materials discovery" "Protein research" "Digital humanities" "Benchmarks" }}<button type="button" data-topic="{{ . }}" aria-pressed="{{ if eq . "All" }}true{{ else }}false{{ end }}">{{ . }}</button>{{ end }}
+  </div>
+  {{ range $s := slice "Current" "Earlier" "Archive" }}
+    <section id="{{ lower $s }}" class="project-group split">
+      <h2>{{ if eq $s "Archive" }}Archived projects{{ else if eq $s "Earlier" }}Earlier work{{ else }}Current projects{{ end }}</h2>
+      <div class="rows">{{ range (where $.RegularPages "Params.aire_status" $s).ByWeight }}{{ if not .Params.private }}
+      <div data-topics="{{ delimit .Params.tags "|" }}">{{ partial "project-row" . }}</div>{{ end }}{{ end }}</div>
+    </section>
+  {{ end }}
+</div>{{ end }}

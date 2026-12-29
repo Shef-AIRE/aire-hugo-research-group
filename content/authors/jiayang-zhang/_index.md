@@ -1,41 +1,19 @@
 ---
-# Display name
 title: Jiayang Zhang
-
-# Username (this should match the folder name)
 authors:
 - jiayang-zhang
-
-# Is this the primary user of the site?
 superuser: false
-
-# Role/position
-role: Deputy Assistant Head of AI Research Engineering, and AI Research Engineer
-
-# Organizations/Affiliations
+role: Former AI Research Engineer
 organizations:
-- name: The University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
-interests:
-- Machine Learning for Healthcare
-- Bioinformatics
-- Medical Imaging
-
-# Social/Academic Networking
-# For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
+- name: University of Sheffield
+  url: https://sheffield.ac.uk/
+bio: Jiayang contributed to research on multimodal AI and virus-like particles.
 user_groups:
-- Researchers
+- Former members
+aire_order: 4
+aire_role: Former AI Research Engineer
 ---
 
-Jiayang is an AI Research Engineer (AIRE) and the Deputy Assistant Head of AIRE at the University of Sheffield, under the lead of [Prof. Haiping Lu](https://haipinglu.github.io).
+Jiayang joined AIRE in March 2024. She worked with colleagues in biological engineering to [study how proteins assemble into virus-like particles](/project/virus-like-particles/). She was also one of four equal contributors to the team’s [Perspective on deployment-centric multimodal AI](https://eprints.whiterose.ac.uk/id/eprint/233872/).
 
-She recieved her Bachelor's and Master's degree in Physics from Imperial College London. See her [LinkedIn](https://www.linkedin.com/in/jiayang-zhang/) for more information. 
+Jiayang returned to Imperial College London for a PhD in AI for biomedicine. See her [LinkedIn page](https://www.linkedin.com/in/jiayang-zhang/) for more information.

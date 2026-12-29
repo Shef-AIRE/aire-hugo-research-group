@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="reading">
+  <a href="/project/" class="link back">← All projects</a>
+  {{ $items := where .Pages "Params.private" "ne" true }}
+  {{ if $items }}<h1>{{ .Title }}</h1>{{ else }}
+    <h1>Research topics</h1>
+    {{ $items = site.Taxonomies.tags.Alphabetical }}
+  {{ end }}
+  <div class="rows">
+    {{ range $items }}
+      {{ $p := .Page }}
+      {{ if eq $p.Section "project" }}{{ partial "project-row" $p }}
+      {{ else }}<a class="project-row" href="{{ $p.RelPermalink }}">{{ $p.Title }}{{ partial "icon" "arrow" }}</a>{{ end }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}

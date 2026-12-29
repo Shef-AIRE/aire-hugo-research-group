@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {{ $title := cond .IsHome "Sheffield AI Research Engineering (AIRE) | University of Sheffield" (printf "%s | %s" .Title site.Title) }}
+  {{ $desc := .Params.summary | default .Params.bio | default site.Params.marketing.seo.description }}
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc | plainify }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ if or .Params.private (eq .Kind "404") }}<meta name="robots" content="noindex">{{ end }}
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc | plainify }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="{{ "aire/share.jpg" | absURL }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sheffield AI Research Engineering at the Centre for Machine Intelligence">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/aire/mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  {{ if .IsHome }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ResearchOrganization" "name" site.Title "alternateName" "AIRE" "url" site.BaseURL "logo" ("aire/mark.svg" | absURL) "sameAs" (slice "https://github.com/Shef-AIRE" "https://sheffield.ac.uk/machine-intelligence/ai-research-engineering") "parentOrganization" (dict "@type" "Organization" "name" "Centre for Machine Intelligence, University of Sheffield" "url" "https://sheffield.ac.uk/machine-intelligence") | jsonify | safeJS }}</script>{{ end }}
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("aire-theme")||"light"}catch(e){}</script>
+  {{ $css := resources.Get "aire/site.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{ $js := resources.Get "aire/site.js" | minify | fingerprint }}
+  <script defer src="{{ $js.RelPermalink }}"></script>
+  {{ if hugo.IsProduction }}{{ with site.Params.marketing.analytics.google_analytics }}
+  <script async data-analytics src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+  <script data-analytics>if (location.hostname==='shef-aire.github.io'){ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config",{{ . }}); }</script>
+  {{ end }}{{ end }}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="wrap nav">
+    {{ partial "brand" . }}
+    <nav id="navigation" aria-label="Main">{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
+    <div class="tools">
+      <button id="find" aria-label="Search website" aria-keyshortcuts="/" title="Search AIRE (press /)" aria-haspopup="dialog">{{ partial "icon" "search" }}<span>Search</span></button>
+      <button id="theme" aria-label="Switch to dark mode">{{ partial "icon" "moon" }}{{ partial "icon" "sun" }}</button>
+      <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation">{{ partial "icon" "menu" }}{{ partial "icon" "close" }}</button>
+    </div>
+  </div></header>
+  <dialog id="search" aria-labelledby="searchLabel"><div class="dialog-title"><label id="searchLabel" for="query">Search AIRE</label><button aria-label="Close search" id="dismiss">{{ partial "icon" "close" }}</button></div>
+    <input id="query" type="search" placeholder="Search people, projects or software" autocomplete="off">
+    <p role="status" id="count"></p><div id="results"></div>
+  </dialog>
+  <main id="main" tabindex="-1">{{ block "main" . }}{{ end }}</main>
+  <footer><div class="wrap footer"><div>{{ partial "brand" . }}<p>Sheffield AI Research Engineering (AIRE)<br>University of Sheffield</p></div>
+    <nav aria-label="More links"><a href="https://sheffield.ac.uk/machine-intelligence">Centre for Machine Intelligence</a><a href="/opportunities/">Opportunities</a><a href="https://github.com/Shef-AIRE">GitHub</a><a href="/#contact">Contact</a></nav>
+    <div class="fine">© {{ now.Year }} Sheffield AI Research Engineering <span>Built with <a href="https://gohugo.io/">Hugo</a> and <a href="https://wowchemy.com/">Wowchemy</a></span></div>
+  </div></footer>
+</body></html>

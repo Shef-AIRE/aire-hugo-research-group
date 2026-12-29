@@ -1,0 +1,12 @@
+{{- $items := slice -}}
+{{- range site.Pages -}}
+  {{- if and .File (or (and (eq .Section "authors") (eq .Kind "term")) (and (eq .Section "project") .IsPage (ne .Params.aire_status "Archive"))) -}}
+    {{- $items = $items | append (dict "title" .Title "keywords" (.Params.search_terms | default "") "url" .RelPermalink "type" (cond (eq .Section "authors") "Person" (cond (eq .Section "project") "Research" "AIRE")) "text" (printf "%s %s %s %s" (.Params.role | default "") (.Params.summary | default "") (.Params.aire_focus | default "") .Plain)) -}}
+  {{- end -}}
+{{- end -}}
+{{- range site.Data.aire.software -}}
+  {{- $items = $items | append (dict "title" .name "url" (printf "/#%s" (.name | urlize)) "type" "Software" "text" .text) -}}
+{{- end -}}
+{{- $items = $items | append (dict "title" "Work with us" "url" "/#contact" "type" "Contact" "text" "Funded collaborations, contact, partnership, email, support and funding proposals") (dict "title" "Funding and support" "keywords" "UKRI396 grants EPSRC" "url" "/#support" "type" "AIRE" "text" "CMI grants Wellcome PyKale donations alumni Dinesh Sandra Naik CD3 EPSRC UKOMAIN philanthropy") -}}
+{{- $items = $items | append (dict "title" "Opportunities at AIRE" "url" "/opportunities/" "type" "AIRE" "text" "Jobs careers vacancies recruitment positions hiring research engineer posts join apply work at Sheffield") (dict "title" "Supporting AIRE" "url" "/#giving" "type" "Giving" "text" "Donate donation giving gifts support donors alumni philanthropy sponsor Naik") (dict "title" "Research projects" "url" "/project/" "type" "Research" "text" "Browse topics publications papers earlier research completed projects") (dict "title" "AIRE team" "url" "/team/" "type" "People" "text" "Leadership AI Research Engineers AIREs members staff people former members alumni") -}}
+{{- $items | jsonify -}}

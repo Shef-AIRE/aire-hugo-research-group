@@ -1,41 +1,26 @@
 ---
-# Display name
 title: Xianyuan Liu
-
-# Username (this should match the folder name)
 authors:
 - xianyuan-liu
-
-# Is this the primary user of the site?
 superuser: false
-
-# Role/position
-role: Assistant Head of AI Research Engineering, and Senior AI Research Engineer
-
-# Organizations/Affiliations
+role: Deputy Head of AI Research Engineering and Academic Fellow in Multimodal AI
 organizations:
-- name: The University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
+- name: University of Sheffield
+  url: https://sheffield.ac.uk/
+bio: Xianyuan develops multimodal AI to predict the properties of new materials and guide their design.
 interests:
-- Video Domain Adaptation
-- Machine Learning
-- AI Engineering
-
-# Social/Academic Networking
-# For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
+- Multimodal AI
+- Materials discovery
+- Research software
 user_groups:
-- Researchers
+- Leadership
+aire_order: 2
+aire_role: Deputy Head of AIRE
+aire_focus: Materials discovery and design
 ---
 
-Xianyuan is an Assistant Head of AI Research Engineering at the Centre for Machine Intelligence and Senior AI Research Engineer at the University of Sheffield. 
+Xianyuan is Deputy Head of AIRE and an Academic Fellow in Multimodal AI in Sheffield’s School of Computer Science. He contributes to [PyKale](https://pykale.github.io/), an open-source library for multimodal machine learning.
 
-He received his Ph.D. degree in Signal and Information Processing from the University of Chinese Academy of Sciences, China, in 2023. Prior to that, he received his Bachelor’s degree in Measuring Control Technology and Instruments from Southeast University, China, in 2016. See his [homepage](https://xianyuanliu.github.io/) and [LinkedIn](https://www.linkedin.com/in/xianyuanliu/) for more information.
+He works with [materials scientists](/project/digital-materials-discovery/) to combine experimental measurements and simulations. His research explores how these sources can help scientists predict the properties of new materials and decide which candidates to test.
+
+See his [homepage](https://xianyuanliu.github.io/) and [LinkedIn page](https://www.linkedin.com/in/xianyuanliu/) for more information.

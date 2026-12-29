@@ -1,0 +1,7 @@
+{{ $picture := .Resources.GetMatch "avatar*" }}
+{{ with $picture }}
+  {{ $small := .Fill "336x336 webp q86 Center" }}
+  <img class="portrait" width="336" height="336" loading="lazy" src="{{ $small.RelPermalink }}" alt="">
+{{ else }}
+  <span class="portrait blank" aria-hidden="true">{{ substr .Title 0 1 }}</span>
+{{ end }}

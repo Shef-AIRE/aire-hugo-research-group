@@ -10,11 +10,11 @@ authors:
 superuser: false
 
 # Role/position
-role: Head of the Division of Clinical Neurology
+role: Professor of Neurology and Neurobiology and Head of the Division of Clinical Neurology
 
 # Organizations/Affiliations
 organizations:
-- name: The University of Sheffield
+- name: University of Oxford
   url: ""
 
 # Short bio (displayed in user profile at end of posts)

@@ -1,40 +1,19 @@
 ---
-# Display name
 title: Alan Thomas
-
-# Username (this should match the folder name)
 authors:
 - alan-thomas
-
-# Is this the primary user of the site?
 superuser: false
-
-# Role/position
-role: AI Research Engineer
-
-# Organizations/Affiliations
+role: Former AI Research Engineer
 organizations:
-- name: The University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
-interests:
-- Generative AI
-- Foundation models 
-- Natural Language Processing
-
-# Social/Academic Networking
-# For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
+- name: University of Sheffield
+  url: https://sheffield.ac.uk/
+bio: Alan worked on correcting errors in digitised historical newspapers.
 user_groups:
-- Researchers
+- Former members
+aire_order: 2
+aire_role: Former AI Research Engineer
 ---
-Alan is an AI Research Engineer (AIRE) at the University of Sheffield, under the lead of [Prof. Haiping Lu](https://haipinglu.github.io).
 
-He received his Master's degree in Computer Science from the University of Manchester. His research focuses on the application of generative AI and foundation models across textual, visual, audio and spatial data types.
+Alan was an AI Research Engineer at Sheffield from July 2023 to June 2025. He worked with digital humanities researchers to [correct transcription errors in historical newspapers](/project/historical-doc-text-correction/), using language models and images of the original pages.
+
+He is now an [MLOps Engineer at Fuzzy Labs](https://www.fuzzylabs.ai/about-us).

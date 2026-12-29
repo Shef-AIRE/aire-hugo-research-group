@@ -1,0 +1,12 @@
+{{ $people := where site.Pages "Section" "authors" }}
+{{ range $group := slice "Leadership" "Research engineers" "Former members" }}
+  {{ if or (ne $group "Former members") (not $.IsHome) }}
+    <h3 class="team-header"{{ if eq $group "Former members" }} id="former"{{ end }}>{{ if eq $group "Research engineers" }}AI Research Engineers (AIREs){{ else }}{{ $group }}{{ end }}</h3>
+    <div class="people {{ $group | urlize }}">
+    {{ range sort (where $people "Params.user_groups" "intersect" (slice $group)) "Params.aire_order" }}
+      <a class="person" href="{{ .RelPermalink }}">{{ partial "portrait" . }}<div><h4>{{ .Title }}</h4>
+      <span>{{ .Params.aire_role }}</span>{{ with .Params.aire_focus }}<p>{{ . }}</p>{{ end }}</div></a>
+    {{ end }}
+    </div>
+  {{ end }}
+{{ end }}

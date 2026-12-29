@@ -1,0 +1,2 @@
+{{ define "main" }}<section class="band wrap"><a class="link back" href="/team/">← AIRE team</a><h1>Team and collaborators</h1>
+<div class="names">{{ range .Pages.ByTitle }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</div></section>{{ end }}

@@ -1,36 +1,6 @@
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
-
 main:
-  - name: About
-    url: '#about'
-    weight: 10
-  #- name: News
-    #url: news
-    #weight: 20
-  - name: Projects
-    url: project
-    weight: 20
-  - name: Team
-    url: '#team'
-    weight: 30
-  - name: Contact
-    url: '#contact'
-    weight: 40
-  - name: Publications
-    url: 'https://scholar.google.com/citations?hl=en&user=ySFL-jYAAAAJ'
-    weight: 50
-  #- name: Events
-    #url: event
-    #weight: 40
-  #- name: Q&A
-    #url: q-and-a
-    #weight: 40
-  #- name: Contact
-    #url: contact
-    #weight: 60
-  #- name: Github
-    #url: https://github.com/Shef-AIRE
-    #weight: 70
+  - {name: Research, url: '/#research', weight: 10}
+  - {name: Software, url: '/#software', weight: 20}
+  - {name: Team, url: '/#team', weight: 30}
+  - {name: Funding, url: '/#support', weight: 40}
+  - {name: Work with us, url: '/#contact', weight: 50}

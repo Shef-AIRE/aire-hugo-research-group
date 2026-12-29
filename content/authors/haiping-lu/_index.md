@@ -1,41 +1,27 @@
 ---
-# Display name
 title: Haiping Lu
-
-# Username (this should match the folder name)
 authors:
 - haiping-lu
-
-# Is this the primary user of the site?
 superuser: true
-
-# Role/position
-role: Head of AI Research Engineering, Professor of Machine Learning, and Turing Academic Lead
-
-# Organizations/Affiliations
+role: Head of AI Research Engineering and Professor of Machine Learning
 organizations:
-- name: The University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-  
+- name: University of Sheffield
+  url: https://sheffield.ac.uk/
+bio: Haiping founded AIRE and directs the UK Open Multimodal AI Network. He works on deployment-centric multimodal AI for healthcare and scientific discovery.
 interests:
-- Translational AI Technologies
-- Multimodal Learning
-- Healthcare Applications
-- Multidimensional Data Analysis
-- Bioinformatics
-- Medical Imaging
-
-# Social/Academic Networking
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
+- Multimodal AI
+- Cancer research
+- Protein engineering
+- Materials discovery
 user_groups:
-- Researchers
+- Leadership
+aire_order: 1
+aire_role: Head of AIRE
+aire_focus: Multimodal AI and scientific discovery
 ---
 
-Haiping is the Head of AI Research Engineering, a Professor of Machine Learning and AI Strategy Lead at the Department of Computer Science, the Turing Academic Lead, and Insigneo Research Director for Healthcare Data / AI, at the University of Sheffield. He is also the Machine Learning Theme Lead for Sheffield in the N8 Centre of Excellence in Computationally Intensive Research and the lead organiser of the Alan Turing Institute’s interest group on Meta-learning for multimodal data. 
+Haiping founded and leads Sheffield’s AI Research Engineering team at the [Centre for Machine Intelligence](https://sheffield.ac.uk/machine-intelligence). He is Professor of Machine Learning in the School of Computer Science and Director of the [UK Open Multimodal AI Network (UKOMAIN)](https://multimodalai.github.io/).
 
-He received his Ph.D. degree in Electrical and Computer Engineering from the University of Toronto, Canada, in 2008. Prior to that, he received his Bachlor's and Master's degrees in Electrical and Electronics Engineering from Nanyang Technological University, Singapore, in 2001 and 2004, respectively. See his [homepage](https://haipinglu.github.io/) for more information.
+His research asks how to make reliable predictions from the information available when a clinician or scientist needs to make a decision. He established the [Open Multimodal AI Benchmark (OMAIB)](/project/omaib/) and leads the development of [PyKale](https://pykale.github.io/), an open-source library for multimodal machine learning.
+
+See his [homepage](https://haipinglu.github.io/) for more information.

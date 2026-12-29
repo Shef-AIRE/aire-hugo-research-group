@@ -1,0 +1,62 @@
+# AIRE homepage copy. Project details belong in content/project and profiles in content/authors.
+statement: "Our AI Research Engineering (AIRE) team conducts original research and turns new AI methods into open-source software."
+intro: "Our engineers shape research questions with collaborators, run experiments and publish the results. We use industry-standard practices such as code review and automated testing to build [libraries](/#software) and [benchmarks](/project/omaib/) that others can use and extend."
+highlights:
+  - project: digital-materials-discovery
+    category: Materials discovery
+    headline: Testing predictions on unfamiliar materials
+    result: "Using 1,705 laboratory measurements, we found that models predicted bandgaps less accurately for families of semiconductors they had never seen."
+    image: materials.webp
+  - project: nerve-pain-detection
+    category: Brain imaging
+    headline: Two views of the same brain scan
+    result: "Across two datasets, combining two views of brain activity predicted response to pain medication more accurately than either view alone."
+    image: brain.jpg
+  - project: historical-doc-text-correction
+    category: Digital humanities
+    headline: Recovering words in historic newspapers
+    result: "On the BLN600 newspaper collection, combining images and text cut character and word error rates by about 90% compared with the original machine transcription."
+    image: press.webp
+software:
+  - name: PyKale
+    text: Combine multiple sources of data and test machine learning methods across disciplines with our PyTorch library.
+    logo: pykale_logo.png
+    links:
+      - ['Overview', 'https://pykale.github.io/']
+      - ['Documentation', 'https://pykale.readthedocs.io/']
+      - ['GitHub', 'https://github.com/pykale/pykale']
+  - name: KaleCancer
+    text: Compare survival models that use clinical records, pathology slides and radiology images. Available as an alpha release for research.
+    logo: kalecancer-logo.png
+    links:
+      - ['Overview', 'https://pykale.github.io/cancer/']
+      - ['GitHub', 'https://github.com/pykale/cancer']
+  - name: Historical newspapers
+    text: Explore four models for correcting optical character recognition (OCR) errors and image patches from the BLN600 collection.
+    icon: file
+    links:
+      - ['Models', 'https://huggingface.co/pykale']
+      - ['Image patches', 'https://huggingface.co/datasets/pykale/bln600-img-patch']
+      - ['Code', 'https://github.com/Shef-AIRE/vlms_post-ocr_correction']
+  - name: Scientific benchmarks and tools
+    text: Test bandgap predictions against experimental measurements or study how protein subunits assemble into virus-like particles.
+    icon: crystal
+    links:
+      - ['RealMat-BaG', 'https://github.com/Shef-AIRE/bandgap-benchmark']
+      - ['StoicIML', 'https://github.com/Shef-AIRE/StoicIML']
+support:
+  - name: UK Open Multimodal AI Network
+    link: https://gtr.ukri.org/find-research-and-innovation/project/4ae9d5f2-0a9c-488b-987b-0d4b634fc103
+    scope: £1.82m EPSRC NetworkPlus award
+    copy: "UKOMAIN supports three AI Research Engineer posts. Our engineers develop software for the Open Multimodal AI Benchmark (OMAIB) and work with partners to design tests for real-world applications."
+    project: omaib
+  - name: Cancer Data Driven Detection
+    link: https://news.cancerresearchuk.org/2025/01/22/10m-funding-cancer-data-driven-detection-programme/
+    scope: £10m national programme
+    copy: "AIRE contributes to Sheffield’s work on cancer risk prediction within CD3, funded by Cancer Research UK, NIHR and EPSRC."
+    project: cancer-detection
+  - name: Brain imaging and neuropathic pain
+    link: https://gtr.ukri.org/find-research-and-innovation/project/2b8abd58-4dc9-4953-9301-45cefff0fe4a
+    scope: £445,541 EPSRC project · Completed
+    copy: "Our engineers worked with clinicians and researchers to investigate treatment response using brain imaging, supported by EPSRC grant EP/Y017544/1."
+    project: nerve-pain-detection

@@ -1,14 +1,13 @@
 ---
-title: Multimodal Cardiothoracic Disease Prediction
+title: Multimodal AI for cardiothoracic assessment
 date: "2023-07-05"
-weight: 30
-summary: Utilising advanced AI to process multimodal cardiothoracic data for enhanced diagnosis and prognosis of Cardiothoracic Disease (CTD), paving the way for personalised medical care and transformative approaches in heart and lung health.
-
+weight: 7
+summary: We explored how AI could help assess heart and lung disease. Two studies examined how to estimate pressure in the heart using non-invasive tests.
+aire_status: Earlier
 tags:
 - Healthcare and medicine
 - Multimodal AI
 - Explainable AI
-
 authors:
 - Mohammod Suvon
 - Wenrui Fan
@@ -21,35 +20,31 @@ authors:
 - Shuo Zhou
 - Chen Chen
 - Haiping Lu
-
-# Optional external URL for project (replaces project detail page).
-external_link: ""
-
+aire_links:
+- name: MICCAI 2024 paper
+  url: https://papers.miccai.org/miccai-2024/549-Paper1503.html
+- name: CardioVAE code
+  url: https://github.com/Shef-AIRE/AI4Cardiothoracic-CardioVAE
+- name: IEEE TMI 2026 paper
+  url: https://eprints.whiterose.ac.uk/id/eprint/242635/
+- name: TMI code
+  url: https://github.com/prasunc/hemodynamics
 image:
-  caption:
   focal_point: Smart
-
-# links:
-# - icon: twitter
-#   icon_pack: fab
-#   name: Follow
-#   url: https://twitter.com/georgecushen
-# url_code: ""
-# url_pdf: ""
-# url_slides: ""
-# url_video: ""
-
-# Slides (optional).
-#   Associate this project with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides = "example-slides"` references `content/slides/example-slides.md`.
-#   Otherwise, set `slides = ""`.
-# slides: example
 ---
-**University of Sheffield Collaborating Faculties**: Faculty of Medicine, Dentistry and Health, Faculty of Social Science, and Faculty of Engineering
 
-**External Partner**: Sheffield Teaching Hospitals NHS Foundation Trust
+Working with Andrew Swift and colleagues at Sheffield Teaching Hospitals, we explored how combining medical images, heart recordings and clinical records could help assess heart and lung disease.
 
-**Overview**: Our project aims to develop a sophisticated Artificial Intelligence (AI) system which can process multimodal, multi-vendor, multi-centre, and multi-pathophysiological cardiothoracic data, such as Chest Radiographs (CXR), Echocardiogram (ECG), Computed Tomography (CT), Magnetic Resonance Imaging (MRI) and Electronic Health Record (EHR), to segment and classify pathophysiological features and improve the diagnosis, prognosis, and therapeutic response prediction of Cardiothoracic Disease (CTD) such as Pulmonary Hypertension (PH), Chronic Obstructive Pulmonary Disease (COPD) and Abnormal Heart Rhythms (AHR) to a level at which advanced methods such as contrastive learning, foundation model, meta-learning, few-shot and zero-shot learning can successfully extract interpretable clinical parameters.
+One question concerned the pressure at which the heart fills. Measuring it can involve passing a catheter into a blood vessel. Could researchers identify elevated pressure from non-invasive tests?
 
-**Motivation**: Cardiothoracic disease refers to a variety of conditions that affect the heart and lungs, including coronary artery disease, heart failure, lung cancer, and diseases of the chest wall. These illnesses can impact the overall function and structure of the heart and lungs, and they often require specialised care, potentially including surgery. Despite substantial progress in medical technology, the early diagnosis of these diseases remains a challenge due to the complexity of disease development and the vague symptoms produced in the early stages. In our initial study, we will utilise the [MIMIC datasets](https://archive.physionet.org/physiobank/database/mimicdb/), which comprise various data modalities within a comprehensive open-access database. This dataset has been the foundation for high-quality research in areas ranging from intensive care and mortality prediction to disease classification in pathology. Additionally, we will use the in-house dataset, [ASPIRE registry](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/aspire-registry/), which also offers multiple data modalities, to further test our model. In the short term, the project's success could lead to improved diagnosis and monitoring of cardiothoracic diseases, potentially reducing the need for invasive procedures and facilitating personalised treatment plans. In the long term, our AI system could be adapted to more cardiovascular and respiratory diseases, revolutionising the approach to cardiothoracic medicine and benefiting countless patients worldwide.
+### Combining routine tests
+
+In our [MICCAI 2024 paper](https://papers.miccai.org/miccai-2024/549-Paper1503.html), Mohammod Suvon and colleagues developed [CardioVAE](https://github.com/Shef-AIRE/AI4Cardiothoracic-CardioVAE) to combine chest X-rays and electrocardiograms. They used data from more than 50,000 people to pre-train the model before adapting it to records from 795 participants in the ASPIRE registry.
+
+### Connecting scans and clinical records
+
+In [*IEEE Transactions on Medical Imaging*](https://eprints.whiterose.ac.uk/id/eprint/242635/) in 2026, Prasun Tripathi and colleagues combined cardiac MRI scans with electronic health records. They evaluated their [interpretable model](https://github.com/prasunc/hemodynamics) on **2,641 ASPIRE participants**, examining which features of the scans and records influenced each prediction.
+
+### Support
+
+The 2026 study acknowledges Wellcome and the National Institute for Health and Care Research (NIHR) Sheffield Biomedical Research Centre.

@@ -10,12 +10,12 @@ authors:
 superuser: false
 
 # Role/position
-role: Heads the FMRIB Pain Analgesia-Anaesthesia Imaging Neuroscience (P.A.I.N) Group, University of Oxford
+role: Researcher in pain neuroimaging, FMRIB
 
 # Organizations/Affiliations
 organizations:
-- name:
-  url: ""
+- name: University of Oxford
+  url: https://www.ox.ac.uk/
 
 # Short bio (displayed in user profile at end of posts)
 bio:
