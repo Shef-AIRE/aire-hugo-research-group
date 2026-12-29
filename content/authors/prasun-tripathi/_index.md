@@ -11,7 +11,7 @@ bio: Prasun worked on cardiac imaging and the assessment of cardiovascular disea
 user_groups:
 - Former members
 aire_order: 3
-aire_role: Former Postdoctoral Research Associate
+aire_role: Former Senior AI Research Engineer
 ---
 
 Prasun was a Postdoctoral Research Associate and Senior AI Research Engineer at Sheffield from July 2022 to January 2024. He subsequently joined the team as a visiting researcher.
